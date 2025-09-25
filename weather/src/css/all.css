@@ -1,0 +1,52 @@
+body {
+  background-color: rgb(21, 14, 78) !important;
+}
+
+.custom-container {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.title {
+  color: white;
+  padding: 1rem;
+}
+.title h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 0;
+}
+.title h3 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  margin: 2rem 0;
+}
+
+.weather-item {
+  color: white;
+  background-color: rgb(49, 77, 129);
+  border-radius: 20px;
+  width: calc((100% - 3rem) / 2);
+  padding: 2rem;
+  cursor: pointer;
+}
+.weather-item .city {
+  font-size: 28px;
+  font-weight: 600;
+}
+.weather-item .current-temp {
+  font-size: 40px;
+  font-weight: 700;
+}
+.weather-item .status-icon i {
+  font-size: 32px;
+}
+.weather-item:hover {
+  background-color: rgb(34, 54, 93);
+}/*# sourceMappingURL=all.css.map */
